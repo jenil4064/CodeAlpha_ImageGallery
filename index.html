@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Lenscape | Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Lenscape<span>.</span></h1>
+        <p>Explore the world through a different lens.</p>
+    </header>
+
+    <main>
+
+        <!-- Category Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active"
+                    data-filter="all">All</button>
+
+            <button class="filter-btn"
+                    data-filter="nature">Nature</button>
+
+            <button class="filter-btn"
+                    data-filter="animals">Animals</button>
+
+            <button class="filter-btn"
+                    data-filter="architecture">Architecture</button>
+        </div>
+
+        <!-- Image Gallery -->
+        <section class="gallery" aria-label="Image Gallery">
+
+            <button class="image-card" data-category="nature">
+                <img src="images/nature1.png"
+                     alt="Beautiful Mountains">
+                <span class="overlay">Beautiful Mountains</span>
+            </button>
+
+            <button class="image-card" data-category="nature">
+                <img src="images/nature2.png"
+                     alt="Forest Waterfall">
+                <span class="overlay">Forest Waterfall</span>
+            </button>
+
+            <button class="image-card" data-category="nature">
+                <img src="images/nature3.png"
+                     alt="Sunset Beach">
+                <span class="overlay">Sunset Beach</span>
+            </button>
+
+            <button class="image-card" data-category="animals">
+                <img src="images/animal1.png"
+                     alt="Majestic Lion">
+                <span class="overlay">Majestic Lion</span>
+            </button>
+
+            <button class="image-card" data-category="animals">
+                <img src="images/animal2.png"
+                     alt="Wild Elephant">
+                <span class="overlay">Wild Elephant</span>
+            </button>
+
+            <button class="image-card" data-category="animals">
+                <img src="images/animal3.png"
+                     alt="Colorful Parrot">
+                <span class="overlay">Colorful Parrot</span>
+            </button>
+
+            <button class="image-card" data-category="architecture">
+                <img src="images/architecture1.png"
+                     alt="Modern Skyscraper">
+                <span class="overlay">Modern Skyscraper</span>
+            </button>
+
+            <button class="image-card" data-category="architecture">
+                <img src="images/architecture2.png"
+                     alt="Taj Mahal">
+                <span class="overlay">Taj Mahal</span>
+            </button>
+
+            <button class="image-card" data-category="architecture">
+                <img src="images/architecture3.png"
+                     alt="Modern Bridge">
+                <span class="overlay">Modern Bridge</span>
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Lightbox -->
+    <dialog class="lightbox" id="lightbox"
+            aria-label="Image preview">
+
+        <button class="close-btn" id="closeBtn"
+                aria-label="Close">&times;</button>
+
+        <button class="prev-btn" id="prevBtn"
+                aria-label="Previous image">&#10094;</button>
+
+        <div class="lightbox-content">
+            <img id="lightboxImage" alt="">
+            <p id="caption"></p>
+            <p id="imageCounter"></p>
+        </div>
+
+        <button class="next-btn" id="nextBtn"
+                aria-label="Next image">&#10095;</button>
+
+    </dialog>
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed & Developed by Jenil Parsaniya</p>
+        <p>CodeAlpha Internship Task 1 - Image Gallery</p>
+    </footer>
+
+</body>
+</html>
